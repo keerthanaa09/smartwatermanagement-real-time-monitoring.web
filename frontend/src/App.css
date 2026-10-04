@@ -1,0 +1,1337 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7fb;
+  color: #172033;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+
+/* SIDEBAR */
+
+.sidebar {
+  width: 250px;
+  background: #0f172a;
+  color: white;
+  padding: 28px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 45px;
+}
+
+.logo-icon {
+  font-size: 34px;
+}
+
+.logo h2 {
+  margin: 0;
+  font-size: 21px;
+}
+
+.logo span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+nav a {
+  padding: 14px;
+  border-radius: 10px;
+  color: #cbd5e1;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+nav a:hover,
+nav a.active {
+  background: #2563eb;
+  color: white;
+}
+
+.system-status {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 15px;
+  background: #1e293b;
+  border-radius: 10px;
+}
+
+.status-dot {
+  width: 10px;
+  height: 10px;
+  background: #22c55e;
+  border-radius: 50%;
+}
+
+.system-status strong {
+  display: block;
+  font-size: 13px;
+}
+
+.system-status span {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+
+/* MAIN */
+
+.main {
+  flex: 1;
+  padding: 35px;
+  overflow-x: hidden;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+
+.header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.refresh-btn {
+  border: none;
+  background: #2563eb;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.refresh-btn:hover {
+  background: #1d4ed8;
+}
+
+
+/* CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.card {
+  background: white;
+  padding: 24px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-top span {
+  font-size: 25px;
+}
+
+.card-top small {
+  color: #64748b;
+}
+
+.card h2 {
+  font-size: 30px;
+  margin: 20px 0 5px;
+}
+
+.card p {
+  margin: 0;
+  color: #64748b;
+}
+
+.progress {
+  height: 7px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  margin-top: 18px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 10px;
+}
+
+.pump-on {
+  color: #16a34a;
+}
+
+.pump-off {
+  color: #64748b;
+}
+
+
+/* CONTENT GRID */
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.panel {
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.panel-header h2 {
+  margin: 0 0 5px;
+  font-size: 19px;
+}
+
+.panel-header p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.live-badge {
+  color: #16a34a;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.chart {
+  height: 320px;
+}
+
+
+/* PREDICTION */
+
+.prediction-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 17px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.prediction-item:last-child {
+  border-bottom: none;
+}
+
+.prediction-item span {
+  color: #64748b;
+}
+
+.prediction-item strong {
+  color: #2563eb;
+}
+
+
+/* ALERTS */
+
+.alerts-panel {
+  margin-bottom: 25px;
+}
+
+.alert {
+  display: flex;
+  gap: 15px;
+  padding: 18px;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+
+.alert-icon {
+  font-size: 23px;
+}
+
+.alert strong {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.alert p {
+  margin: 0;
+  font-size: 13px;
+}
+
+.success {
+  background: #f0fdf4;
+  color: #166534;
+}
+
+.warning {
+  background: #fffbeb;
+  color: #92400e;
+}
+
+.danger {
+  background: #fef2f2;
+  color: #991b1b;
+}
+
+.error-box {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+
+/* LOADING */
+
+.loading-screen {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.loader {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e2e8f0;
+  border-top-color: #2563eb;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 15px;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* FOOTER */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  color: #64748b;
+  font-size: 12px;
+  padding: 15px 5px;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1100px) {
+
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    width: 210px;
+  }
+}
+
+
+@media (max-width: 700px) {
+
+  .sidebar {
+    display: none;
+  }
+
+  .main {
+    padding: 20px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+}
+.refresh-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.last-updated {
+  display: block;
+  margin-top: 8px;
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* =========================
+   LIVE MONITORING
+========================= */
+
+.page {
+  width: 100%;
+}
+
+.page-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.page-header h1 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+
+.page-header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.live-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #f0fdf4;
+  color: #166534;
+  padding: 10px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.monitor-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.monitor-card {
+  background: white;
+  padding: 22px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.06);
+
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.monitor-icon {
+  font-size: 30px;
+}
+
+.monitor-card span {
+  display: block;
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 7px;
+}
+
+.monitor-card strong {
+  font-size: 24px;
+}
+
+.monitor-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+
+/* TANK */
+
+.tank-panel {
+  min-height: 450px;
+}
+
+.tank {
+  width: 210px;
+  height: 320px;
+
+  margin: 30px auto;
+
+  border: 5px solid #cbd5e1;
+  border-radius: 20px;
+
+  position: relative;
+  overflow: hidden;
+
+  background: #f8fafc;
+}
+
+.water {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+
+  background: #3b82f6;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: height 0.8s ease;
+}
+
+.water span {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+
+/* SENSOR ROWS */
+
+.sensor-row {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.sensor-row:last-child {
+  border-bottom: none;
+}
+
+.sensor-row span {
+  color: #64748b;
+}
+
+.sensor-row strong {
+  color: #2563eb;
+}
+
+
+/* CHART */
+
+.monitoring-chart {
+  margin-bottom: 25px;
+}
+
+.monitoring-chart .chart {
+  height: 350px;
+}
+
+
+@media (max-width: 1000px) {
+
+  .monitor-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .monitor-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .monitor-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .page-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+  }
+
+}
+/* =================================
+   LEAK DETECTION
+================================= */
+
+.detection-status {
+  padding: 10px 16px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.safe-status {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.danger-status {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.leak-status-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  margin-bottom: 25px;
+}
+
+.safe-card {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+}
+
+.danger-card {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.leak-status-icon {
+  font-size: 45px;
+}
+
+.leak-status-card h2 {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.leak-status-card p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.leak-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+
+  margin-bottom: 25px;
+}
+
+.leak-card {
+  background: white;
+
+  padding: 25px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 4px 15px rgba(15, 23, 42, 0.06);
+}
+
+.leak-card-icon {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.leak-card span {
+  display: block;
+  color: #64748b;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.leak-card strong {
+  font-size: 27px;
+}
+
+.detector-active {
+  color: #16a34a;
+}
+
+.leak-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  gap: 20px;
+
+  margin-bottom: 25px;
+}
+
+.detection-row {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 18px 0;
+
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.detection-row:last-child {
+  border-bottom: none;
+}
+
+.detection-row span {
+  color: #64748b;
+}
+
+.text-safe {
+  color: #16a34a !important;
+}
+
+.text-danger {
+  color: #dc2626 !important;
+}
+
+.detection-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.detection-step {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.detection-step span {
+  width: 32px;
+  height: 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #dbeafe;
+  color: #2563eb;
+
+  border-radius: 50%;
+
+  font-weight: bold;
+}
+
+.detection-step p {
+  margin: 0;
+  color: #475569;
+}
+
+.leak-note {
+  margin-bottom: 25px;
+}
+
+.leak-note h2 {
+  margin-top: 0;
+  font-size: 18px;
+}
+
+.leak-note p {
+  color: #64748b;
+  line-height: 1.7;
+}
+
+
+@media (max-width: 1000px) {
+
+  .leak-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .leak-grid {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+
+@media (max-width: 600px) {
+
+  .leak-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .leak-status-card {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+}
+
+/* ============================= */
+/* ALERTS PAGE */
+/* ============================= */
+
+.alerts-panel {
+  margin-top: 24px;
+}
+
+.alert-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.alert-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 18px;
+  border-radius: 14px;
+  border: 1px solid #e5e7eb;
+}
+
+.alert-item.danger {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.alert-item.warning {
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+
+.alert-item.info {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.alert-icon {
+  font-size: 28px;
+  min-width: 42px;
+}
+
+.alert-content {
+  flex: 1;
+}
+
+.alert-content h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+}
+
+.alert-content p {
+  margin: 0 0 8px;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.alert-content small {
+  color: #94a3b8;
+}
+
+.no-alerts {
+  text-align: center;
+  padding: 55px 20px;
+}
+
+.no-alerts-icon {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 15px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #dcfce7;
+  color: #16a34a;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.no-alerts h2 {
+  margin-bottom: 8px;
+}
+
+.no-alerts p {
+  color: #64748b;
+}
+
+/* ============================= */
+/* SETTINGS PAGE */
+/* ============================= */
+
+.settings-panel {
+  margin-top: 24px;
+}
+
+.settings-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.setting-row:last-child {
+  border-bottom: none;
+}
+
+.setting-row h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.setting-row p {
+  margin: 0;
+  color: #64748b;
+  line-height: 1.5;
+}
+
+/* TOGGLE SWITCH */
+
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 52px;
+  height: 28px;
+  flex-shrink: 0;
+}
+
+.switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  inset: 0;
+  background: #cbd5e1;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 22px;
+  height: 22px;
+  left: 3px;
+  top: 3px;
+  background: white;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.switch input:checked + .slider {
+  background: #2563eb;
+}
+
+.switch input:checked + .slider::before {
+  transform: translateX(24px);
+}
+
+/* ================================= */
+/* TEXT VISIBILITY / CONTRAST FIX */
+/* ================================= */
+
+/* Main page heading */
+.page-header h1 {
+  color: #111827 !important;
+  font-weight: 700;
+}
+
+/* Page description */
+.page-header p {
+  color: #475569 !important;
+  font-weight: 500;
+}
+
+/* All panel headings */
+.panel h2 {
+  color: #111827 !important;
+  font-weight: 700;
+}
+
+/* Panel header descriptions */
+.panel-header p {
+  color: #475569 !important;
+  font-weight: 500;
+}
+
+/* Card labels */
+.ai-card span,
+.monitor-card span,
+.leak-card span {
+  color: #334155 !important;
+  font-weight: 500;
+}
+
+/* Card small descriptions */
+.ai-card small,
+.monitor-card small,
+.leak-card small {
+  color: #64748b !important;
+}
+
+/* General paragraph text */
+.panel p {
+  color: #475569;
+}
+
+/* Sensor / comparison / statistics labels */
+.sensor-row span,
+.comparison-row span,
+.detection-row span,
+.model-status-row span {
+  color: #334155 !important;
+  font-weight: 500;
+}
+
+/* Values */
+.sensor-row strong,
+.comparison-row strong,
+.detection-row strong,
+.model-status-row strong {
+  color: #111827;
+  font-weight: 700;
+}
+
+/* Detection steps */
+.detection-step p {
+  color: #334155 !important;
+  font-weight: 500;
+}
+
+/* Important note */
+.leak-note p {
+  color: #475569 !important;
+}
+
+/* Alert text */
+.alert-content h3 {
+  color: #111827 !important;
+}
+
+.alert-content p {
+  color: #334155 !important;
+}
+
+.alert-content small {
+  color: #64748b !important;
+}
+
+/* Settings text */
+.setting-row h3 {
+  color: #111827 !important;
+}
+
+.setting-row p {
+  color: #475569 !important;
+}
+
+/* AI explanation */
+.ai-message {
+  color: #334155 !important;
+  font-weight: 500;
+}
+
+/* Page status badges */
+.ai-status,
+.detection-status {
+  font-weight: 700;
+}
+
+/* =========================================
+   FINAL TEXT VISIBILITY FIX
+   ========================================= */
+
+/* Main dashboard/page titles */
+h1,
+h2,
+h3,
+h4 {
+  color: #111827 !important;
+  opacity: 1 !important;
+}
+
+/* Main page header */
+.page-header h1 {
+  color: #111827 !important;
+  font-weight: 800 !important;
+  opacity: 1 !important;
+}
+
+.page-header p {
+  color: #334155 !important;
+  opacity: 1 !important;
+}
+
+/* Panel headings */
+.panel-header h2 {
+  color: #111827 !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+}
+
+.panel-header p {
+  color: #475569 !important;
+  opacity: 1 !important;
+}
+
+/* Dashboard cards */
+.ai-card span,
+.monitor-card span,
+.leak-card span {
+  color: #334155 !important;
+  opacity: 1 !important;
+}
+
+.ai-card strong,
+.monitor-card strong,
+.leak-card strong {
+  color: #111827 !important;
+  opacity: 1 !important;
+  font-weight: 800 !important;
+}
+
+.ai-card small,
+.monitor-card small,
+.leak-card small {
+  color: #475569 !important;
+  opacity: 1 !important;
+}
+
+/* Preserve pump status colors */
+.ai-card strong.pump-on,
+.monitor-card strong.pump-on,
+.leak-card strong.pump-on {
+  color: #16a34a !important;
+}
+
+.ai-card strong.pump-off,
+.monitor-card strong.pump-off,
+.leak-card strong.pump-off {
+  color: #334155 !important;
+}
+
+/* Sensor rows */
+.sensor-row span,
+.comparison-row span,
+.detection-row span,
+.model-status-row span {
+  color: #334155 !important;
+  opacity: 1 !important;
+}
+
+.sensor-row strong,
+.comparison-row strong,
+.detection-row strong,
+.model-status-row strong {
+  color: #111827 !important;
+  opacity: 1 !important;
+  font-weight: 700 !important;
+}
+
+/* Detection status */
+.text-safe {
+  color: #15803d !important;
+  opacity: 1 !important;
+  font-weight: 700 !important;
+}
+
+.text-danger {
+  color: #dc2626 !important;
+  opacity: 1 !important;
+  font-weight: 700 !important;
+}
+
+/* AI detector */
+.detector-active {
+  color: #15803d !important;
+  opacity: 1 !important;
+  font-weight: 800 !important;
+}
+
+/* AI explanation / messages */
+.ai-message {
+  color: #1f2937 !important;
+  opacity: 1 !important;
+}
+
+.ai-message p,
+.ai-message span {
+  color: #1f2937 !important;
+  opacity: 1 !important;
+}
+
+/* Leak detection status message */
+.leak-status-card h2 {
+  color: #111827 !important;
+  opacity: 1 !important;
+}
+
+.leak-status-card p {
+  color: #334155 !important;
+  opacity: 1 !important;
+}
+
+/* Leak detection note */
+.leak-note h2 {
+  color: #111827 !important;
+}
+
+.leak-note p {
+  color: #334155 !important;
+  opacity: 1 !important;
+}
+
+/* Detection steps */
+.detection-step p {
+  color: #334155 !important;
+  opacity: 1 !important;
+}
+
+.detection-step span {
+  color: #2563eb !important;
+  font-weight: 700 !important;
+}
+
+/* Alerts */
+.alert-content h3 {
+  color: #111827 !important;
+  opacity: 1 !important;
+}
+
+.alert-content p {
+  color: #334155 !important;
+  opacity: 1 !important;
+}
+
+.alert-content small {
+  color: #475569 !important;
+}
+
+/* Settings */
+.setting-row h3 {
+  color: #111827 !important;
+}
+
+.setting-row p {
+  color: #334155 !important;
+}
+
+/* Dashboard title and normal text */
+.dashboard h1,
+.dashboard h2,
+.dashboard h3 {
+  color: #111827 !important;
+  opacity: 1 !important;
+}
+
+.dashboard p {
+  color: #334155 !important;
+  opacity: 1 !important;
+}
+
+/* Live monitoring */
+.page h1,
+.page h2,
+.page h3 {
+  color: #111827 !important;
+}
+
+.page p {
+  color: #334155 !important;
+}
+
+/* Live status */
+.live-status {
+  color: #166534 !important;
+  font-weight: 600 !important;
+}
+
+/* Prediction comparison */
+.change-up {
+  color: #16a34a !important;
+}
+
+.change-down {
+  color: #dc2626 !important;
+}
+
+/* Normal system status */
+.safe-status {
+  color: #166534 !important;
+  font-weight: 700 !important;
+}
+
+/* Warning status */
+.danger-status {
+  color: #b91c1c !important;
+  font-weight: 700 !important;
+}
+
+/* AI status */
+.ai-status {
+  color: #1d4ed8 !important;
+  font-weight: 700 !important;
+  opacity: 1 !important;
+}
+
+/* AI Prediction alignment */
+
+.prediction-item {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 20px !important;
+  width: 100% !important;
+}
+
+.prediction-item span {
+  color: #334155 !important;
+  white-space: nowrap !important;
+  flex: 1 !important;
+}
+
+.prediction-item strong {
+  color: #2563eb !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  text-align: right !important;
+  font-weight: 700 !important;
+}
