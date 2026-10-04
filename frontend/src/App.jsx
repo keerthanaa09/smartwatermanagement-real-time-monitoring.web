@@ -18,7 +18,7 @@ import Alerts from "./pages/Alerts";
 import Settings from "./pages/Settings";
 import "./App.css";
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://smartwater-backend-production-93f4.up.railway.app";
 
 function App() {
   const [data, setData] = useState(null);
