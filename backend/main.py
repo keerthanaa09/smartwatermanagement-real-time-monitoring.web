@@ -15,7 +15,6 @@ app = FastAPI(
     version="1.0"
 )
 
-
 # Allow React frontend to communicate with FastAPI
 app.add_middleware(
     CORSMiddleware,
